@@ -1,0 +1,28 @@
+.shopping-bag{
+    background-color: gray;
+    border-radius: 50%;
+}
+.card .sale-card{
+    top: 15px;
+    left: 10px;
+}
+.card ul{
+    top: 17px;
+    right: 10px;
+}
+.card ul svg{
+    padding: 5px;
+    border: 1px gray solid;
+    border-radius: 50%;
+    display: none;
+
+}
+.card:hover{
+    border: green solid 3px;
+}
+.card:hover ul svg{
+    display: flex;
+}
+.card:hover .card-title{
+    color: green;
+}
